@@ -16,7 +16,8 @@ const markdownFiles = [
   "docs/README.md",
   "docs/PRODUCT_BRIEF.md",
   "docs/releases/v0.4.1.md",
-  "docs/releases/v0.5.0.md"
+  "docs/releases/v0.5.0.md",
+  "docs/releases/v1.0.0.md"
 ];
 
 const failures = [];

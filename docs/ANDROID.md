@@ -18,7 +18,14 @@ Descargá o compartí el archivo JSON y elegí Mise, o compartí texto con `---M
 
 ## Compilar
 
-Ejecutá `pnpm run android:sync`. Con `JAVA_HOME` y `ANDROID_HOME` configurados, ejecutá `gradlew.bat assembleDebug` dentro de `android`.
+Ejecutá `pnpm run android:sync`. Con `JAVA_HOME` y `ANDROID_HOME` configurados, ejecutá `gradlew.bat assembleDebug` dentro de `android` para probar en un teléfono.
 
-Antes de una distribución pública se necesita una firma de release, el identificador definitivo y pruebas de batería, giro y notificaciones en Samsung Galaxy A55 y Poco X5 Pro.
+## Publicar una versión
+
+1. Subí `versionCode` y `versionName` en `android/app/build.gradle`, y `version` en `package.json`.
+2. `pnpm run android:sync` y, dentro de `android`, `gradlew.bat assembleRelease`.
+3. En la raíz: `powershell -ExecutionPolicy Bypass -File scripts\firmar-release.ps1`. Deja el APK firmado en `artifacts/`.
+4. Publicalo en GitHub Releases con las notas de `docs/releases/`.
+
+La primera vez, el script crea la clave en `%USERPROFILE%\.mise-firma\mise-release.jks` y pide una contraseña. La clave y la contraseña no van al repositorio: guardá una copia fuera de la computadora. Sin ellas, una versión nueva no se puede instalar sobre la anterior.
 

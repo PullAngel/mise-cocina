@@ -1,11 +1,15 @@
 # Historial de versiones
 
-Este proyecto sigue versionado semántico mientras el contrato y la aplicación maduran. Las versiones `0.x` pueden cambiar comportamiento o formato con una guía de migración.
+Este proyecto sigue versionado semántico. Desde 1.0.0, las versiones `1.x` siguen abriendo recetas `mise.recipe` 1.2 y se instalan sobre la anterior conservando la sesión y las recetas recientes. Las versiones `0.x` podían cambiar comportamiento o formato.
 
-## Sin publicar
+## 1.0.0 — 2026-12-10
+
+Primera versión estable.
 
 ### Cambiado
 
+- **Firma de release:** el APK deja de ser una compilación de depuración y se firma con una clave propia. Quien tenga 0.5.0 o una versión anterior debe desinstalarla antes de instalar esta.
+- Las dependencias quedan fijadas a versiones exactas.
 - **Licencia del código:** de GPL-3.0-or-later a [PolyForm Noncommercial 1.0.0](LICENSE), de forma prospectiva. El código sigue siendo público y se puede estudiar, modificar y compartir sin fines comerciales; la explotación comercial queda reservada al titular. No es Open Source en el sentido de la OSI. Las versiones 0.4.1 y 0.5.0 conservan la GPL (texto en `LICENSES/GPL-3.0-or-later.txt`). Ver [docs/LICENSING.md](docs/LICENSING.md).
 - Las contribuciones requieren aceptar un [CLA](CLA.md). Guía actualizada en [CONTRIBUTING.md](CONTRIBUTING.md), con casilla en la plantilla de pull request y [documento de mantenimiento](docs/CLA_SETUP.md).
 - README: la descarga del APK pasa al principio, con pasos para personas no técnicas, y las imágenes de portada son capturas reales del teléfono en lugar de una maqueta.

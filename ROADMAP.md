@@ -2,16 +2,15 @@
 
 Mise se desarrolla primero como herramienta personal y comunitaria. Las prioridades cambian a partir de cocinar con la aplicación y observar problemas reales.
 
-## Ahora — alpha cotidiana
+## Ahora — serie 1.x
 
 - Corregir errores encontrados en sesiones reales.
 - Validar giro, scroll, temporizadores y notificaciones en más dispositivos Android.
-- Refinar las trece recetas precargadas y el contrato `mise.recipe` 1.2.
+- Refinar las doce recetas precargadas y el contrato `mise.recipe` 1.2.
 - Mejorar accesibilidad, tamaños dinámicos y contraste sin perder lectura a distancia.
 
 ## Próximo
 
-- Firma reproducible de APK y canal claro de versiones.
 - Importación y exportación más guiadas.
 - Pruebas de compatibilidad del esquema para herramientas de terceros.
 - Mejor síntesis de voz y continuidad de lectura en segundo plano.

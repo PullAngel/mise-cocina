@@ -4,10 +4,10 @@
   <p><strong>La receta deja de ser un texto y se convierte en una mesa de trabajo.</strong></p>
   <p>Aplicación local, con código fuente público, para cocinar las recetas que armás con tu chatbot. Sin cuenta, sin servidor y sin API key.</p>
 
-  [![Estado: alpha](https://img.shields.io/badge/estado-alpha-F7C943?style=flat-square&labelColor=17242A)](ROADMAP.md)
+  [![Estado: estable](https://img.shields.io/badge/estado-estable-2F7651?style=flat-square&labelColor=17242A)](ROADMAP.md)
   [![Licencia: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/licencia-PolyForm%20Noncommercial%201.0.0-2F7651?style=flat-square&labelColor=17242A)](LICENSE)
   [![Android y PWA](https://img.shields.io/badge/plataforma-Android%20%2B%20PWA-F15B47?style=flat-square&labelColor=17242A)](docs/ANDROID.md)
-  [![Versión: 0.5.0](https://img.shields.io/badge/versión-0.5.0-F4F0DB?style=flat-square&labelColor=17242A)](https://github.com/PullAngel/mise-cocina/releases/latest)
+  [![Versión: 1.0.0](https://img.shields.io/badge/versión-1.0.0-F4F0DB?style=flat-square&labelColor=17242A)](https://github.com/PullAngel/mise-cocina/releases/latest)
 </div>
 
 ## Descargar para Android
@@ -22,7 +22,9 @@
 2. Abrí el archivo descargado. Android te va a pedir permiso para instalar apps desde el navegador o desde el administrador de archivos: permitilo.
 3. Abrí Mise. La primera vez, un tutorial te muestra dónde está cada cosa.
 
-Es una versión **alpha** para pruebas. Android puede avisarte que la app viene de una fuente externa: es normal fuera de Google Play. Verificá que la descargaste desde este repositorio, `PullAngel/mise-cocina`. Al instalar una versión nueva sobre la anterior se conservan tus recetas, salvo que Android pida desinstalar la anterior por un cambio de firma.
+Android puede avisarte que la app viene de una fuente externa: es normal fuera de Google Play. Verificá que la descargaste desde este repositorio, `PullAngel/mise-cocina`. Desde la 1.0.0, instalar una versión nueva sobre la anterior conserva tu sesión y tus recetas recientes.
+
+> **Si tenés instalada la 0.5.0 o una anterior**, desinstalala antes de instalar la 1.0.0: cambió la firma de la app y Android no permite actualizar encima. Guardá antes las recetas que quieras conservar.
 
 ![Mise Cocina en el teléfono: los círculos del temporizador pasan de calma a activo y a crítico mientras se cocina](website/assets/product-preview.png)
 
@@ -91,7 +93,7 @@ La interfaz se reacomoda sola cuando girás el teléfono: recorrido a la izquier
 
 Los detalles del prompt están en el [kit de prompts](docs/PROMPT_KIT.md) y el formato en el [JSON Schema](schema/mise-recipe.schema.json).
 
-Mise está en **alpha**: sirve para pruebas cotidianas, pero todavía no es una publicación de tienda ni promete compatibilidad con todos los fabricantes Android.
+Mise se distribuye desde GitHub, no desde una tienda. Se probó en Samsung Galaxy A55 y Poco X5 Pro; el comportamiento de las alarmas puede variar según el fabricante. Las versiones 1.x siguen abriendo las recetas `mise.recipe` 1.2.
 
 ## Desarrollo
 

@@ -5,6 +5,11 @@ dist/
 !.env.example
 *.log
 artifacts/*.apk
+artifacts/*.idsig
+*.jks
+*.keystore
+*.p12
+keystore.properties
 .DS_Store
 Thumbs.db
 node_modules/

@@ -2,7 +2,7 @@
 
 ## Versiones atendidas
 
-Mientras Mise esté en alpha, las correcciones se publican sobre la versión más reciente. No se mantienen ramas anteriores con actualizaciones de seguridad.
+Las correcciones se publican sobre la versión más reciente. No se mantienen ramas anteriores con actualizaciones de seguridad.
 
 ## Reportar una vulnerabilidad
 

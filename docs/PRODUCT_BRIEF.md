@@ -62,7 +62,7 @@ Mise organiza una misma receta en cuatro capas conectadas:
 
 ## Estado
 
-La versión 0.5.0 es una **alpha para uso cotidiano y pruebas con personas cercanas**. No es una publicación de tienda. La compatibilidad Android, la accesibilidad y el comportamiento de notificaciones todavía se amplían con pruebas reales.
+La versión 1.0.0 es **estable para uso cotidiano**, firmada y distribuida desde GitHub Releases; no es una publicación de tienda. La compatibilidad con otros fabricantes Android y la accesibilidad se siguen ampliando con el uso.
 
 ## Código público y sostenibilidad
 
